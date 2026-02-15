@@ -1,0 +1,21 @@
+{
+  "name": "kuleebyakas.github.io",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:kuleebyakas/kuleebyakas.github.io.git",
+  "author": "Feodor Rusanov <f.rusanov@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "front:dev": "yarn workspace @app/frontend dev",
+    "back:dev": "yarn workspace @app/backend dev",
+    "shadcn@latest": "yarn workspace @app/frontend shadcn@latest"
+  },
+  "devDependencies": {
+    "node-gyp": "^12.2.0",
+    "typescript": "^5.9.3"
+  },
+  "workspaces": [
+    "./packages/*"
+  ],
+  "packageManager": "yarn@4.12.0"
+}

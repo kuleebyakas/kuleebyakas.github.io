@@ -1,0 +1,18 @@
+{
+    "collectionName": "components_components_texts",
+    "info": {
+        "displayName": "text",
+        "icon": "bulletList"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": false
+        },
+        "text": {
+            "type": "blocks"
+        }
+    },
+    "config": {}
+}
